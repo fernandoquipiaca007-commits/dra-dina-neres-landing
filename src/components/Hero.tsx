@@ -8,7 +8,7 @@ export function Hero() {
   const [error, setError] = useState<string | null>(null);
   const [phone, setPhone] = useState('');
 
-  const WhatsAppGroupLink = "https://chat.whatsapp.com/HT75h98yltV0eybfav1GWH";
+  const WhatsAppGroupLink = "https://chat.whatsapp.com/BdohstQwiLk4LC2Tl4P3AN?s=sh&p=a&iam=2";
 
   const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const raw = e.target.value.replace(/\D/g, '');
@@ -71,6 +71,13 @@ export function Hero() {
       
       {/* Top Headline Section */}
       <div className="w-full max-w-4xl text-center space-y-3">
+        {/* Event edition badge */}
+        <div className="flex justify-center">
+          <span className="inline-block bg-forest text-white text-xs md:text-sm font-extrabold tracking-wider uppercase px-4 py-1.5 rounded-full">
+            A Última Aula · Ato 4
+          </span>
+        </div>
+
         {/* Pre-title */}
         <p className="text-[#212424] text-sm md:text-base lg:text-lg font-normal leading-snug">
           Você é Professor(a) do Ensino Fundamental ou Médio e está preocupado com a sua aposentadoria?
@@ -89,7 +96,7 @@ export function Hero() {
         {/* Event Info Highlight */}
         <div className="pt-1">
           <p className="text-[#212424] font-extrabold text-sm md:text-base lg:text-lg tracking-wide">
-            Evento Online e Gratuito | 08 de Outubro | 19h
+            Evento Online e Gratuito | 26 de Novembro | 19h
           </p>
         </div>
       </div>
