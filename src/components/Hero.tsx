@@ -8,7 +8,7 @@ export function Hero() {
   const [error, setError] = useState<string | null>(null);
   const [phone, setPhone] = useState('');
 
-  const WhatsAppGroupLink = "https://chat.whatsapp.com/BdohstQwiLk4LC2Tl4P3AN?s=sh&p=a&iam=2";
+  const WhatsAppGroupLink = "https://chat.whatsapp.com/GpPvO0OXpPR5agg0nJsOh5?s=cl&p=a&iam=2";
 
   const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const raw = e.target.value.replace(/\D/g, '');
