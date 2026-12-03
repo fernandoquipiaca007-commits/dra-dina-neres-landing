@@ -74,30 +74,36 @@ export function Hero() {
         {/* Event edition badge */}
         <div className="flex justify-center">
           <span className="inline-block bg-forest text-white text-xs md:text-sm font-extrabold tracking-wider uppercase px-4 py-1.5 rounded-full">
-            A Última Aula · Ato 4
+            🧭 Recalculando a Rota
           </span>
         </div>
 
         {/* Pre-title */}
         <p className="text-[#212424] text-sm md:text-base lg:text-lg font-normal leading-snug">
-          Você é Professor(a) do Ensino Fundamental ou Médio e está preocupado com a sua aposentadoria?
+          Você sabe qual é o melhor caminho para a sua aposentadoria?
         </p>
 
         {/* Main Headline */}
         <h1 className="text-[#212424] text-xl md:text-2xl lg:text-[28px] font-extrabold leading-[1.3] max-w-3xl mx-auto tracking-tight">
-          Em 1 hora, vou te mostrar os principais erros que fazem professores perderem tempo e dinheiro na hora de se aposentar e como evitar cada um deles.
+          Recalculando a rota: planejando sua aposentadoria
         </h1>
 
         {/* Subheadline Description */}
         <p className="text-[#212424] text-sm md:text-base lg:text-lg max-w-3xl mx-auto leading-relaxed">
-          Participe da nossa Reunião Fechada e Exclusiva no Google Meet e descubra como evitar erros comuns do INSS contra professores e proteger o seu futuro com um bom planejamento.
+          Participe de uma palestra gratuita com a Dra. Diná Neres, advogada especialista em direito previdenciário e focada na aposentadoria do professor, e descubra a importância de planejar o seu futuro com conhecimento e segurança.
         </p>
 
         {/* Event Info Highlight */}
         <div className="pt-1">
           <p className="text-[#212424] font-extrabold text-sm md:text-base lg:text-lg tracking-wide">
-            Evento Online e Gratuito | 26 de Novembro | 19h
+            Evento Presencial e Gratuito | Sexta, 11 de Dezembro | 17h30
           </p>
+          <p className="text-[#212424] text-xs md:text-sm lg:text-base leading-relaxed mt-1.5">
+            ☕ 17h30: recepção com coffee break · 🎤 Em seguida: palestra com a Dra. Diná Neres
+            <br />
+            📍 Auditório Maria Zuleide de Sá Vasconcelos, Faculdade Ibiapaba (FACIBI) · Rua Manoel Frota, nº 363, Planalto, Tianguá/CE
+          </p>
+          <p className="text-[#555555] text-xs md:text-sm mt-1.5">Realização: Felipe Vasconcelos Advocacia</p>
         </div>
       </div>
 
@@ -216,7 +222,7 @@ export function Hero() {
                   Inscrição Confirmada!
                 </h3>
                 <p className="text-xs md:text-sm text-[#444444] leading-relaxed max-w-sm">
-                  Sua vaga está garantida para a Reunião Fechada no Google Meet! Clique no botão abaixo para entrar no Grupo VIP Exclusivo do WhatsApp e receber o link de acesso.
+                  Sua vaga está garantida para a palestra presencial de 11 de dezembro, às 17h30, na FACIBI, em Tianguá/CE! Clique no botão abaixo para entrar no grupo exclusivo do WhatsApp e receber os avisos do evento.
                 </p>
 
                 <a
@@ -243,7 +249,7 @@ export function Hero() {
         </p>
 
         <p className="text-[#212424] text-base md:text-xl font-bold tracking-tight">
-          Não aceite trabalhar mais anos do que você deveria!
+          A rota mais importante é aquela que revela o caminho para a aposentadoria que você merece.
         </p>
 
         {/* Big Action CTA Button */}
